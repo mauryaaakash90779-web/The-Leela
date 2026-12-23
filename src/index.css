@@ -1,0 +1,449 @@
+body{
+  background-color:#fffcf6 !important;
+}
+*{
+  font-family: "Playfair Display", serif;
+}
+.navbar{
+      background: rgb(247, 244, 229) !important;
+      font-family: "Playfair Display", serif;
+       
+       
+}
+/* .navbar {
+  background-color: transparent;
+   color: white;
+    font-family: "Playfair Display", serif;
+}
+
+.navbar:hover {
+  background-color: #f7f4e7;
+  color: black;
+ 
+} */
+
+.btn-r{
+  border: 2px solid rgb(247, 244, 229);
+  background-color: #a06e47 !important;
+}
+.side-bar{
+  background: rgb(247, 244, 229) !important;
+  width: 310px !important;
+}
+
+.dropdown-menu{
+  background: rgb(247, 244, 229) !important;
+}
+
+
+.side-links:hover{
+  color:#d5c28a !important;
+}
+
+/* .hero-media {
+  width: 100%;
+  height: 85vh;
+  object-fit: contain;
+} */
+
+/* .hero-media {
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+  object-position: center;
+} */
+ .hero-media {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+.bg-abs {
+  background-color: rgba(80, 80, 80, 0.75);
+  width: 80%;
+  padding: 8px;
+}
+
+.booking-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+.booking-rows{
+  left: 760px;
+  bottom: 100px;
+}
+
+.btns1 {
+  border: 1px solid white;
+  padding: 4px;
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+}
+
+.hotel-slider {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.hotel-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.hotel-card {
+  flex: 0 0 440px;
+  width: 450px;
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.rm-btn:hover{
+  background-color: #d5c28a !important;
+}
+
+.offers {
+  background-color: #fbf9ef;
+}
+
+.offers h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #666;
+}
+
+.offers-divider img {
+  width: 400px;
+  max-width: 90%;
+}
+
+.offer-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.offer-card img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  display: block;
+}
+
+.offer-card h4 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 20px 25px;
+  color: white;
+  font-family: Georgia, serif;
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+  font-size: 22px;
+}
+
+.experiences {
+  background-color: #fbf9ef;
+}
+
+.experiences h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #666;
+}
+
+.experience-divider img {
+  width: 400px;
+  max-width: 90%;
+}
+
+.experience-card {
+  position: relative;
+  margin-bottom: 45px;
+}
+
+.experience-img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  display: block;
+}
+
+.experience-logo {
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 82px;
+  /* background-color: white; */
+  border: 1px solid #e4d7a4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.experience-logo img {
+  width: 165px;
+  object-fit: contain;
+}
+
+/* FAQs */
+.faq-btn button{
+  border-color: #b8922a !important;
+}
+.faq-btn button:hover{
+  background-color: #856a1f  !important;
+}
+.faq-btn button:first-child{
+  background-color: #856a1f !important;
+}
+
+.leela-footer {
+  background-color: #2c2c2c;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.leela-footer p {
+  margin-bottom: 22px;
+}
+
+.leela-footer a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+
+.nav-link-effect a{
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 5px;
+}
+
+/* Bottom Border */
+.nav-link-effect a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100%;
+  height: 1px;
+  background-color: white;
+
+  transform: translateX(-50%) scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+/* Hover Animation */
+.nav-link-effect a:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+
+.leela-footer h4 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.newsletter input {
+  background: transparent;
+  color: white;
+  border: none;
+  border-bottom: 1px solid #dfc579;
+  border-radius: 0;
+}
+
+.newsletter input::placeholder {
+  color: #aaa;
+}
+
+.newsletter input:focus {
+  background: transparent;
+  color: white;
+  box-shadow: none;
+}
+
+.subscribe-btn {
+  background-color: #dfc579 !important;
+}
+
+
+.social-icons a {
+  font-size: 25px;
+}
+
+.investor-links {
+  border-top: 1px solid #666;
+  border-bottom: 1px solid #666;
+  padding-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.investor-links a {
+  border-right: 1px solid #aaa;
+  padding-right: 12px;
+}
+
+.footer-bottom {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.footer-bottom p {
+  margin-bottom: 10px;
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-legal a {
+  color: #aaa;
+  border-right: 1px solid #777;
+  padding-right: 10px;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .leela-footer section {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+.know-btn:hover{
+  background-color:#ebd48f !important;
+}
+
+
+/* dining */
+.d-hero img{
+  width: 100%;
+  height: 100%;
+
+}
+
+
+.theqube-card {
+  width: 100%;
+}
+
+.theqube-image {
+  position: relative;
+  width: 100%;
+  height: 422px;
+  overflow: hidden;
+}
+
+.theqube-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.theqube-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 50px 25px 20px;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.95),
+    rgba(0, 0, 0, 0)
+  );
+
+  color: white;
+}
+
+.theqube-overlay h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+
+.theqube-overlay p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.theqube-locations {
+  padding-top: 10px;
+}
+
+.location-heading {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.theqube-locations a {
+  color: #666;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .theqube-image {
+    height: 300px;
+  }
+}
+/*  */
+.dining-finder {
+  background-color: #f7f6f3;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.dining-finder h2 {
+  font-size: 38px;
+  font-weight: 300;
+}
+
+.dining-select {
+  height: 55px;
+  border-radius: 0;
+  border: 1px solid #ddd;
+  background-color: white;
+}
+
+@media (max-width: 768px) {
+  .dining-heading h1 {
+    font-size: 32px;
+  }
+
+  .dining-restaurants h2,
+  .dining-finder h2 {
+    font-size: 29px;
+  }
+
+  .dining-card-img {
+    height: 230px;
+  }
+}
