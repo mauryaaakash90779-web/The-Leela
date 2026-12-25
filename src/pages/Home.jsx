@@ -7,10 +7,13 @@ import Experiences from '../components/Experiences'
 import Rewards from '../components/Rewards'
 // import Footer from '../components/Footer'
 import FAQs from '../components/FAQs'
+import Navbar from '../components/Navbar'
+import Footer from '../components/Footer'
 
 const Home = () => {
   return (
     <>
+    <Navbar/>
     <Hero/>
     <Hotels/>
     <About/>
@@ -18,6 +21,7 @@ const Home = () => {
     <Experiences/>
     <Rewards/>
     <FAQs/>
+    <Footer/>
     </>
     
   )

@@ -48,7 +48,9 @@ data-bs-target="#offcanvasNavbar"></i>
           <a className="nav-link active me-3 pt-2 fs-6 fw-bold" aria-current="page" href="#">Login</a>
         </li>
         <li className="nav-item">
+          <a href="/book">
           <button type="button" className="btn btn-r rounded-0 me-2 text-white fs-6">BOOK NOW</button>
+          </a>
         </li>
         </ul>
       </div>

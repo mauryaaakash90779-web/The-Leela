@@ -1,7 +1,7 @@
 
 const FAQs = () => {
   return (
-      <div className="container-fluid px-5 mt-5">
+      <div className="container-fluid px-5 mt-5 mb-5">
 
         <h2 className="text-secondary fs-1" >
           FAQs

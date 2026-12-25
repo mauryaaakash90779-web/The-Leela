@@ -1,7 +1,7 @@
 
 const Footer = () => {
   return (
-    <footer className="leela-footer mt-5">
+    <footer className="leela-footer ">
       <section className="container-fluid px-5 py-5">
         <div className="row">
           <div className="col-md-3 mb-4 nav-link-effect">

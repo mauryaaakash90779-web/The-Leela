@@ -1,7 +1,6 @@
 const Dining = () => {
   return (
     <>
-      {/* MAIN HEADING */}
       <div className="container-fluid d-hero p-0">
         <img
           class="mt-5 pt-5"
@@ -16,8 +15,6 @@ const Dining = () => {
         <div className="devider text-center ">
           <img src="./divider-img.svg" style={{ width: "500px" }} alt="" />
         </div>
-
-        {/* INTRODUCTION */}
 
         <div className=" px-5 mx-5 mt-5">
           <p class="text-secondary center-aligned px-5 mx-5">
